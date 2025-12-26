@@ -32,7 +32,7 @@ async def handle(update: Update, context: ContextTypes.DEFAULT_TYPE):
 
     if 'oklad' not in data:
         data['oklad'] = value
-        await update.message.reply_text('Введи общее кол-во часов:')
+        await update.message.reply_text('Введи общее кол-во отработанных часов:')
         return
 
     if 'ob_h' not in data:
@@ -62,7 +62,7 @@ async def handle(update: Update, context: ContextTypes.DEFAULT_TYPE):
 
     if 'avans1' not in data:
         data['avans1'] = value
-        await update.message.reply_text('Количество двояников:')
+        await update.message.reply_text('Количество двойников:')
         return
 
     if 'dvoiniki' not in data:
@@ -100,9 +100,7 @@ async def handle(update: Update, context: ContextTypes.DEFAULT_TYPE):
         await update.message.reply_text(
             f'💰 ТВОЯ ЗП, РАБОТЯГА:\n\n'
             f'Итого: {zp:.2f}\n'
-            f'Аванс: {avans:.2f}\n'
-            f'Ночные: {nochi:.2f}\n'
-            f'Переработка: {pererab:.2f}'
+            f'Аванс: {avans:.2f}\n'            
         )
 
         users.pop(chat_id)
